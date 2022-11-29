@@ -12,6 +12,8 @@
 * branch, checkout, switch
 * fast forward merge, 3-way merge, rebase
 * reset revert
+<br>
 다음의 내용을 정리한 1-2페이지의 cheat sheet 제작
+<br>
 git cheat sheet
 github cheat sheet
